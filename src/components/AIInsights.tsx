@@ -81,7 +81,7 @@ const AIInsights: React.FC<AIInsightsProps> = ({ analysis }) => {
 
       {analysis.quick_wins && analysis.quick_wins.length > 0 && (
         <div className="quick-wins">
-          <h4>⚡ Quick Wins (< 1 hour)</h4>
+          <h4>⚡ Quick Wins (&lt; 1 hour)</h4>
           <ul className="quick-wins-list">
             {analysis.quick_wins.map((win, index) => (
               <li key={index}>
