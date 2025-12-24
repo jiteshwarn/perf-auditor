@@ -1,0 +1,10 @@
+.score-gauge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-gauge svg {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
